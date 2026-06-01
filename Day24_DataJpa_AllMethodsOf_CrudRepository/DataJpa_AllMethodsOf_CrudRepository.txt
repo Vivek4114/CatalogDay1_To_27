@@ -1,0 +1,102 @@
+Task: Course Enrollment System
+
+Objective
+
+Manage course records using all CrudRepository methods.
+
+Entity: Course
+
+Fields:
+
+id (Long, Primary Key)
+
+courseName (String)
+
+trainerName (String)
+
+duration (Integer)
+
+fee (Double)
+
+startDate (LocalDate)
+
+Repository
+
+Extend:
+
+CrudRepository<Course, Long>
+
+Runner Requirements
+
+Inside CommandLineRunner:
+
+Insert
+------
+1.Insert one course.
+
+2.Insert multiple courses.
+
+Read
+----
+3.Find course by ID.
+ 
+4.Check existence.
+
+5.Find all courses.
+
+6.Find selected courses by IDs.
+
+Count
+-----
+7.Count total courses.
+
+Delete
+------
+8.Delete course by ID.
+
+9.Delete using entity object.
+
+10.Delete multiple by IDs.
+
+11.Delete multiple by entity list.
+
+12.Delete all courses.
+
+What You Must Demonstrate in Each Task
+
+✔ All 12 CrudRepository methods
+✔ Console-based output
+✔ Proper sequence of operations
+✔ Before and after count verification
+✔ Update using save() again
+✔ Optional handling from findById()
+
+🔥 Interview Tip
+-----------------
+When interviewer asks:
+
+What methods are available in CrudRepository?
+
+You should confidently explain:
+
+Insert methods
+
+Read methods
+
+Existence check
+
+Count
+
+Delete methods (5 variations)
+
+And explain difference between:
+
+deleteById()
+
+delete()
+
+deleteAllById()
+
+deleteAll(Iterable)
+
+deleteAll()

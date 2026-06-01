@@ -1,0 +1,123 @@
+Real-Time Task: Product Catalog System with Paging and Sorting.
+---------------------------------------------------------------
+🏢 Scenario:
+You are building a backend system for an e-commerce platform that manages its product catalog. The catalog includes thousands of products and must support:
+
+Displaying products in sorted order (e.g., by name, category, or price)
+
+Displaying products page-by-page for efficient UI rendering
+
+Connecting to a MySQL database for persistence
+
+🎯 Objective:
+Develop a console-based Spring Boot application using Spring Data JPA to implement:
+
+1.Product sorting using findAll(Sort sort)
+
+2.Product pagination using findAll(Pageable pageable)
+
+💼 Business Use Case:
+A store manager wants to:
+
+View all products sorted by price or name
+
+Browse products in pages of 5–10 items at a time (pagination)
+
+The system should:
+
+Insert sample product data on startup
+
+Allow dynamic sorting and paging via the console
+
+Fetch data efficiently for large catalogs
+
+📂 Project Requirements.
+------------------------
+🔸 Tech Stack:
+
+Java 17+
+
+Spring Boot 3.1.5
+
+Spring Data JPA
+
+MySQL/oracle 12c or above
+
+Maven
+
+Console-based user interface
+
+🧱 System Modules
+1. Product Entity
+Contains fields like:
+
+id: Auto-generated
+
+name: Product name
+
+category: e.g., Electronics, Books, Fashion
+
+price: Product price
+
+2. Repository Interface
+Extend PagingAndSortingRepository<Product, Long> to support:
+
+Pagination
+
+Sorting
+
+3. Service Layer
+Implement two core features:
+
+a. Sort All Products
+Method: getAllProductsSorted(String sortField, boolean ascending)
+
+Real use: Manager wants to sort inventory list by price or name.
+
+b. Page Through Products
+Method: getPagedProducts(int page, int size, String sortField, boolean ascending)
+
+Real use: Mobile app or admin panel shows products 10 per page.
+
+4. ConsoleRunner (User Interaction)
+On startup, print a menu:
+
+Welcome to Product Catalog
+
+1. View sorted product list
+2. View paginated product list
+
+Enter your choice:
+Ask for sortField and order (asc/desc)
+
+If pagination is selected, ask for page and size
+
+🗂 Data Example
+ID	Name	Category	Price
+1	iPhone	Electronics	90000.0
+2	Book	Education	300.0
+3	Laptop	Electronics	75000.0
+4	Shoes	Footwear	5000.0
+5	Fridge	Appliances	25000.0
+
+🔍 Example Scenarios
+Scenario 1: Sorted by Price (High to Low)
+Manager wants to see expensive items first.
+
+Input: sortField = price, ascending = false
+Output: iPhone, Laptop, Fridge, Shoes, Book
+Scenario 2: Pagination
+Mobile app loads 2 products per page, sorted by name.
+
+Input: page = 1, size = 2, sortField = name, ascending = true
+Output: Page 2 → Fridge, iPhone
+✅ Deliverables
+Console-based Spring Boot app
+
+Paging and sorting logic in service layer
+
+Sample product data inserted on startup
+
+Works with MySQL (productdb)
+
+Proper layering: entity, repository, service, runner

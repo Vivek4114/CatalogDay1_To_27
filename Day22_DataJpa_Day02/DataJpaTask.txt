@@ -1,0 +1,72 @@
+🟢 Task 1: Hotel Reservation Management System (Console-Based)
+Requirements:
+1️.Entity: HotelReservation
+
+Fields:
+
+id (Long)
+
+customerName (String)
+
+roomType (String)
+
+checkInDate (LocalDate)
+
+checkOutDate (LocalDate)
+
+price (Double)
+
+2️. Repository:
+
+HotelReservationRepository → extends CrudRepository<HotelReservation, Long>
+
+3️. IHotelService Interface:
+void addReservation(HotelReservation reservation);
+Iterable<HotelReservation> getAllReservations();
+Optional<HotelReservation> findReservationById(Long id);
+
+
+
+4. Menu:
+
+Add Reservation
+
+View All Reservations
+
+Find Reservation by ID
+
+Exit
+----------------------------------------------------------------------------------------
+
+🟢 Task 2: Flight Ticket Booking System (Console-Based)
+Entity: FlightBooking
+
+Fields:
+
+id (Long)
+
+passengerName (String)
+
+flightNumber (String)
+
+source (String)
+
+destination (String)
+
+ticketPrice (Double)
+
+Service Methods:
+
+void addFlight(FlightBooking booking);
+Iterable<FlightBooking> getAllFlights();
+Optional<FlightBooking> findFlightById(Long id);
+
+Menu:
+
+Add Flight Booking
+
+View All Bookings
+
+Search by ID
+
+Exit

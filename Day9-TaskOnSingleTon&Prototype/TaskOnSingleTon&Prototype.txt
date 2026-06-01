@@ -1,0 +1,150 @@
+Task 1: Bank Transaction Processing System
+==========================================
+Objective
+
+Understand Singleton for shared balance manager and Prototype for individual transactions.
+
+Classes & Responsibilities
+1️. AccountBalanceManager — Singleton
+
+Purpose:
+
+Maintains bank account balance
+
+Methods
+
+getBalance() → returns current balance
+
+updateBalance(amount) → updates balance after transaction
+
+Input / Output
+
+Input  : 5000
+Output : Balance updated to 45000
+
+2️. TransactionService — Prototype
+
+Purpose:
+
+Represents one transaction (Deposit / Withdraw)
+
+Methods
+
+processTransaction(type, amount)
+
+Input / Output
+
+Input  : Withdraw, 5000
+Output : Transaction successful
+
+3️. BankClient
+
+Purpose:
+
+Simulates multiple transactions
+
+Behavior
+
+Each transaction = new TransactionService
+
+Same balance manager used everywhere
+
+✔ Balance shared
+✔ Transactions independent
+
+Task 2: Hospital Appointment Booking System
+============================================
+Objective
+
+Learn Singleton for schedule management and Prototype for appointments.
+
+Classes & Responsibilities
+1️. DoctorScheduleService — Singleton
+
+Purpose:
+
+Manages doctor availability
+
+Methods
+
+checkAvailability(doctorName)
+
+bookSlot(time)
+
+Input / Output
+
+Input  : Dr.Smith, 10AM
+Output : Slot booked
+
+2️. AppointmentService — Prototype
+
+Purpose:
+
+Represents one patient appointment
+
+Methods
+
+bookAppointment(patientName, doctorName, time)
+
+Input / Output
+
+Input  : Rahul, Dr.Smith, 10AM
+Output : Appointment confirmed
+
+3️. HospitalClient
+
+Behavior
+
+Each booking → new AppointmentService
+
+Same schedule service used
+
+✔ Schedule shared
+✔ Appointments separate
+
+Task 3: Movie Ticket Booking System
+
+ Objective
+
+Demonstrate Singleton for seat management and Prototype for ticket booking.
+
+Classes & Responsibilities
+1️. SeatAvailabilityService — Singleton
+
+Purpose:
+
+Tracks available seats
+
+Methods
+
+checkSeats()
+
+reserveSeat(seatNo)
+
+Input / Output
+
+Input  : A10
+Output : Seat reserved
+
+2️. TicketBookingService — Prototype
+
+Purpose:
+
+Represents one ticket booking request
+
+Methods
+
+bookTicket(movieName, seatNo)
+
+Input / Output
+
+Input  : Avatar, A10
+Output : Ticket booked successfully
+
+3️. TicketClient
+
+Behavior
+
+Each booking → new TicketBookingService
+
+Same seat availability shared

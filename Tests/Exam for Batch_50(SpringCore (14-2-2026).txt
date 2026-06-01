@@ -1,0 +1,12 @@
+Spring Core – JAVA 50
+Topics: @Qualifier, @PropertySource, @Value, Internationalization (I18n)
+-------------------------------------------------------------
+Questions 01:
+Create two implementations of a PaymentService interface and inject a specific implementation into another class using @Qualifier.
+
+Questions 01:
+Create a Spring Core application that reads values from a .properties file using @PropertySource and injects those values into a single class using the @Value annotation
+
+Questions 03:
+Create a Spring application that supports Internationalization (I18n) with English and Telugu message files 
+and retrieves messages based on different locales.

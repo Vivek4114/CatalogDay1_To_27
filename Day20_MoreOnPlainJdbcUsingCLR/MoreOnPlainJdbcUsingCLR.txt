@@ -1,0 +1,158 @@
+Spring Boot Task — Employee Payroll Management System(Plain JDBC + CommandLineRunner)
+
+Objective
+----------
+Design a Spring Boot console application using Plain JDBC (DriverManager, PreparedStatement) and CommandLineRunner to manage employee payroll operations.
+
+This task is useful for interviews in service-based companies like TCS, Infosys, and Wipro, where JDBC fundamentals are important.
+
+Class-Wise Task Design
+1️. Model Layer — Employee
+
+Purpose
+Represents employee data and maps to the database table.
+
+Fields
+
+Employee ID
+
+Name
+
+Department
+
+Salary
+
+Responsibilities
+
+Store employee details
+
+Provide getter and setter methods
+
+Used for transferring data between layers
+
+2️. Repository Layer — Plain JDBC
+
+Purpose
+Handles all database operations using JDBC API without using Spring Data JPA.
+
+Responsibilities
+
+Use:
+
+DriverManager
+
+Connection
+
+PreparedStatement
+
+ResultSet
+
+Operations
+
+Add a new employee
+
+Fetch all employees
+
+Search employee by ID
+
+Update employee salary
+
+Delete employee
+
+Calculate total payroll
+
+
+3️.Service Layer
+
+Purpose
+Acts as a bridge between the Runner and Repository.
+
+Responsibilities
+
+Business logic
+
+Validation
+
+Delegates operations to Repository
+
+Operations
+
+Add employee
+
+Get employee details
+
+Update salary
+
+Delete employee
+
+Payroll calculation
+
+4️. Runner Layer — CommandLineRunner
+
+Purpose
+Acts as the main execution class in Spring Boot.
+
+Responsibilities
+
+Automatically runs when the application starts
+
+Takes input from the user using Scanner
+
+Calls service methods
+
+Displays output in the console
+
+Menu-Driven Features
+
+The runner should show options like:
+
+Add Employee
+
+View All Employees
+
+Search Employee
+
+Update Salary
+
+Delete Employee
+
+Total Payroll
+
+Exit
+
+5️.Database Design
+
+Table: Employee
+
+Fields:
+ID (Primary Key)
+
+Name
+
+Department
+
+Salary
+
+Concepts to Practice
+
+Table creation
+
+Insert and update queries
+
+Aggregate function (SUM)
+
+6️.Expected Console Flow
+
+Example:
+
+===== Employee Payroll System =====
+
+1. Add Employee  
+2. View All  
+3. Search  
+4. Update Salary  
+5. Delete  
+6. Total Payroll  
+7. Exit  
+
+Enter your choice:

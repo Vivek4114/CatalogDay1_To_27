@@ -1,0 +1,202 @@
+Spring Tasks on XML + Annotation (ComponentScan)
+=================================================
+Note: Use XML file only to enable component-scan and create object using Spring container.
+Use @Component in classes.
+
+Q1) MobileRechargeBillCalculator
+
+Scenario
+A telecom company calculates the final recharge bill based on plan amount and extra data usage.
+
+Class
+
+MobileRechargeBillCalculator
+
+Fields
+
+double planAmount
+
+double extraDataUsedGB
+
+double costPerGB
+
+Constructor
+
+Accept planAmount, extraDataUsedGB, costPerGB
+
+Method
+
+double generateRechargeBill()
+
+Logic
+
+total = planAmount + (extraDataUsedGB * costPerGB)
+
+Input
+
+planAmount = 299
+
+extraDataUsedGB = 4
+
+costPerGB = 25
+
+Output
+
+Recharge Bill: ₹399.0
+
+Q2) CarServiceBillGenerator
+
+Scenario
+A car service center generates the total service bill using service charge, parts cost, and GST percentage.
+
+Class
+
+CarServiceBillGenerator
+
+Fields
+
+double serviceCharge
+
+double partsCost
+
+double gstPercentage
+
+Constructor
+
+Accept all 3 values
+
+Method
+
+double generateFinalBill()
+
+Logic
+
+base = serviceCharge + partsCost
+gst = (base * gstPercentage / 100)
+total = base + gst
+
+Input
+
+serviceCharge = 1200
+
+partsCost = 1800
+
+gstPercentage = 18
+
+Output
+
+Final Service Bill: ₹3540.0
+
+Q3) LibraryFineCalculator
+
+Scenario
+A library calculates fine based on number of late days and fine amount per day.
+
+Class
+
+LibraryFineCalculator
+
+Fields
+
+int lateDays
+
+double finePerDay
+
+Constructor
+
+Accept lateDays, finePerDay
+
+Method
+
+double calculateFine()
+
+Input
+
+lateDays = 9
+
+finePerDay = 5
+
+Output
+
+Library Fine: ₹45.0
+
+Q4) OnlineFoodOrderBillCalculator
+Scenario
+
+A food delivery app generates bill based on food cost, delivery charge and discount percentage.
+
+Class
+
+OnlineFoodOrderBillCalculator
+
+Fields
+
+double foodCost
+
+double deliveryCharge
+
+double discountPercentage
+
+Constructor
+
+Accept all values
+
+Method
+
+double generateBill()
+
+Logic
+
+total = foodCost + deliveryCharge
+discount = total * discountPercentage / 100
+finalBill = total - discount
+
+Input
+
+foodCost = 450
+
+deliveryCharge = 50
+
+discountPercentage = 10
+
+Output
+
+ Final Food Bill: ₹450.0
+
+Q5) EmployeeBonusCalculator
+
+Scenario
+A company calculates employee bonus based on salary and bonus percentage.
+
+Class
+
+EmployeeBonusCalculator
+
+Fields
+
+double employeeSalary
+
+double bonusPercentage
+
+Constructor
+
+Accept both values
+
+Method
+
+double calculateBonus()
+
+Logic
+
+bonus = employeeSalary * bonusPercentage / 100
+
+Input
+
+employeeSalary = 50000
+
+bonusPercentage = 15
+
+Output
+
+Employee Bonus: ₹7500.0
+

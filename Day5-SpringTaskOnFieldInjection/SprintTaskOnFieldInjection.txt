@@ -1,0 +1,200 @@
+TASK 1: Online Movie Ticket Booking System
+===========================================
+(Field Injection | AppConfig)
+
+📌 Scenario
+
+An online movie ticket booking system calculates the total payable amount including tax.
+
+🎬 Class: TicketDetails
+
+Fields (Input):
+
+ticketPrice
+
+numberOfTickets
+
+entertainmentTaxPercentage
+
+Responsibility:
+Stores ticket pricing and tax information.
+
+🧮 Class: TicketBillCalculator
+
+Field Injected:
+
+TicketDetails ticketDetails
+
+Method:
+
+calculateTotalAmount()
+
+Responsibility:
+Calculates total ticket cost including tax.
+
+🧪 Input
+Ticket Price = 200  
+Number of Tickets = 3  
+Entertainment Tax = 10%
+
+📤 Output
+Total Ticket Amount = ₹660
+=======================================================================
+✅ TASK 2: Electricity Bill Calculation System
+
+(Field Injection | AppConfig)
+
+📌 Scenario
+
+An electricity board calculates the monthly bill based on unit consumption.
+
+⚡ Class: MeterReading
+
+Fields (Input):
+
+unitsConsumed
+
+costPerUnit
+
+Responsibility:
+Holds electricity usage details.
+
+🧮 Class: ElectricityBillCalculator
+
+Field Injected:
+
+MeterReading meterReading
+
+Method:
+
+calculateBill()
+
+Responsibility:
+Calculates total electricity bill.
+
+🧪 Input
+Units Consumed = 350  
+Cost Per Unit = 6
+
+📤 Output
+Electricity Bill Amount = ₹2100
+===============================================================
+✅ TASK 3: Bank Loan EMI Calculator
+
+(Field Injection | AppConfig)
+
+📌 Scenario
+
+A bank calculates EMI based on loan amount, interest rate, and tenure.
+
+🏦 Class: LoanDetails
+
+Fields (Input):
+
+loanAmount
+
+annualInterestRate
+
+tenureInMonths
+
+Responsibility:
+Stores loan information.
+
+🧮 Class: EmiCalculator
+
+Field Injected:
+
+LoanDetails loanDetails
+
+Method:
+
+calculateEmi()
+
+Responsibility:
+Calculates monthly EMI.
+
+🧪 Input
+Loan Amount = 5,00,000  
+Interest Rate = 10%  
+Tenure = 60 months
+
+📤 Output
+Monthly EMI = ₹10,624
+
+✅ TASK 4: Online Shopping Discount System
+
+(Field Injection | AppConfig)
+
+📌 Scenario
+
+An e-commerce system calculates the final payable amount after discount.
+
+🛒 Class: ProductDetails
+
+Fields (Input):
+
+productPrice
+
+discountPercentage
+
+Responsibility:
+Stores product and discount details.
+
+🧮 Class: DiscountCalculator
+
+Field Injected:
+
+ProductDetails productDetails
+
+Method:
+
+calculateFinalAmount()
+
+Responsibility:
+Calculates price after discount.
+
+🧪 Input
+Product Price = 3000  
+Discount = 15%
+
+📤 Output
+Final Payable Amount = ₹2550
+=====================================================
+✅ TASK 5: Hotel Room Billing System
+
+(Field Injection | AppConfig)
+
+📌 Scenario
+
+A hotel calculates the total room bill based on stay duration.
+
+🏨 Class: RoomDetails
+
+Fields (Input):
+
+numberOfDays
+
+rentPerDay
+
+Responsibility:
+Stores stay and rent information.
+
+🧮 Class: RoomBillCalculator
+
+Field Injected:
+
+RoomDetails roomDetails
+
+Method:
+
+calculateTotalBill()
+
+Responsibility:
+Calculates total room charges.
+
+🧪 Input
+Number of Days = 4  
+Rent Per Day = 1800
+
+📤 Output
+Total Room Bill = ₹7200

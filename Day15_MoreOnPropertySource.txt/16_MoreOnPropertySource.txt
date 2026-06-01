@@ -1,0 +1,160 @@
+
+Question-1: Dynamic Payment Gateway Fee Calculator
+
+📝 Task: Implement a system that calculates transaction fees dynamically based on the chosen payment method.
+
+Properties file (payment.properties):
+
+payment.credit.base=5
+payment.credit.percentage=2.5
+
+payment.debit.base=2
+payment.debit.percentage=1.5
+
+payment.upi.base=0
+payment.upi.percentage=1
+
+
+Requirements:
+
+Define PaymentStrategy interface with double calculateFee(double amount).
+
+Implement CreditCardPayment, DebitCardPayment, and UpiPayment.
+
+Use @Component("credit"), @Component("debit"), @Component("upi").
+
+Properties injected with @Value.
+
+Service: PaymentService.getPaymentFee(String type, double amount).
+
+MainApp: Test for all 3 methods with amount 1000.0.
+
+✅ Expected Output:
+
+Credit Card Fee: 30.0
+Debit Card Fee: 17.0
+UPI Fee: 10.0
+---------------------------------------------------------------------------------------------------------------------------
+Question-2: Dynamic Discount Calculator for E-Commerce
+
+📝 Task: Create a system to calculate discounts dynamically based on customer type.
+
+Properties file (discount.properties):
+
+discount.regular.flat=50
+discount.regular.percentage=5
+
+discount.premium.flat=100
+discount.premium.percentage=10
+
+discount.vip.flat=200
+discount.vip.percentage=15
+
+
+Requirements:
+
+Interface: DiscountStrategy { double calculateDiscount(double amount); }
+
+Implement RegularDiscount, PremiumDiscount, VipDiscount.
+
+Use @Component("regular"), etc.
+
+Service: DiscountService.getDiscount(String type, double amount).
+
+MainApp: Test with amount 2000.0.
+
+✅ Expected Output:
+
+Regular Discount: 150.0
+Premium Discount: 300.0
+VIP Discount: 500.0
+------------------------------------------------------------------------------------------------------------
+Question-3: Dynamic Tax Calculator (State-wise GST System)
+
+📝 Task: A tax calculator that applies different GST rates based on the state.
+
+Properties file (tax.properties):
+
+tax.karnataka.rate=18
+tax.maharashtra.rate=12
+tax.delhi.rate=5
+
+
+Requirements:
+
+Interface: TaxStrategy { double calculateTax(double amount); }
+
+Implement KarnatakaTax, MaharashtraTax, DelhiTax.
+
+Use @Component("karnataka"), etc.
+
+Service: TaxService.getTax(String state, double amount).
+
+MainApp: Test with 10000.0.
+
+✅ Expected Output:
+
+Karnataka Tax: 1800.0
+Maharashtra Tax: 1200.0
+Delhi Tax: 500.0
+-------------------------------------------------------------------------------------------------------------------
+Question-4: Dynamic Loan Interest Calculator
+
+📝 Task: Loan processing system that calculates interest based on loan type.
+
+Properties file (loan.properties):
+
+loan.home.rate=6.5
+loan.car.rate=8.0
+loan.personal.rate=12.5
+
+
+Requirements:
+
+Interface: LoanStrategy { double calculateInterest(double principal, int years); }
+
+Implement HomeLoan, CarLoan, PersonalLoan.
+
+Use @Component("home"), etc.
+
+Formula: (principal * rate * years) / 100
+
+Service: LoanService.getInterest(String type, double principal, int years).
+
+MainApp: Test with principal=500000, years=5.
+
+✅ Expected Output:
+
+Home Loan Interest: 162500.0
+Car Loan Interest: 200000.0
+Personal Loan Interest: 312500.0
+----------------------------------------------------------------------------------------------
+Question-5: Dynamic Notification Sender System
+
+📝 Task: Send notifications dynamically via Email, SMS, or Push.
+
+Properties file (notification.properties):
+
+notification.email.cost=2
+notification.sms.cost=1
+notification.push.cost=0.5
+
+
+Requirements:
+
+Interface: NotificationStrategy { double send(String message); }
+
+Implement EmailNotification, SmsNotification, PushNotification.
+
+Each strategy prints the message and returns cost.
+
+Service: NotificationService.sendNotification(String type, String message).
+
+MainApp: Test with "Order Shipped".
+
+✅ Expected Output:
+
+Sending Email: Order Shipped | Cost: 2.0
+Sending SMS: Order Shipped | Cost: 1.0
+Sending Push: Order Shipped | Cost: 0.5
+ 

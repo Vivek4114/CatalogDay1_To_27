@@ -1,0 +1,10 @@
+Coding Questions: 5
+Ques-1 Create a Spring Core application using Java-based configuration (AppConfig) to demonstrate Setter Injection between Student and Course classes.
+
+Ques-2 Implement Constructor Injection using AppConfig where an Employee depends on a Department object. Print employee details.
+
+Ques-3 Demonstrate Field Injection using @Autowired in a Car class that depends on an Engine class using AppConfig.
+
+Ques-4 Create two implementations of an interface (PaymentService) and use @Qualifier to inject the required implementation into OrderService.
+
+Ques-5 Build a small Spring Core app using mixed injection types (constructor + field) and explain the execution using a main() method.

@@ -1,0 +1,59 @@
+Task 1: Student Grade Management System Using Plain JDBC
+Objective:
+Build a console-based Java application using Plain JDBC to manage students and their grades. The system allows adding student records, viewing all students, and calculating the average marks.
+
+Features:
+Add a new student (Student ID, Name, Subject, Marks)
+
+View all student records
+
+Calculate and display average marks of all students
+
+Application Layers:
+1️.Model Layer (Entity)
+Define a Student class with:
+
+long Student ID
+
+String Name
+
+String Subject
+
+double Marks
+
+2️. DAO Layer (Database Access)
+Use Plain JDBC to perform:
+
+Insert new student records
+
+Retrieve all students
+
+Compute average of all marks
+
+3️. Service Layer (Business Logic)
+Delegate tasks to DAO
+
+Provide methods to get all student data and calculate average marks
+
+4️.Controller Layer (Console UI)
+Offer options to:
+
+Add student
+
+View all students
+
+Show average marks
+
+Database Setup (MySQL)
+
+Table: students
+Columns:
+
+id (BIGINT, Primary Key)
+
+name (VARCHAR)
+
+subject (VARCHAR)
+
+marks (DOUBLE)
+

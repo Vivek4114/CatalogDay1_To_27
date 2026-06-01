@@ -1,0 +1,60 @@
+Task 2 — Student Record Finder (console-based)
+
+Goal: Manage Student data and practice multi-criteria finder methods.
+
+Entity fields: id, firstName, lastName, grade (Integer), city, active (Boolean)
+
+Stepwise
+
+Create project StudentFinderApp (Spring Boot + JPA).
+
+Add Student entity with the fields above.
+
+Create StudentRepository.
+
+Add finder methods:
+
+List<Student> findByCity(String city)
+
+List<Student> findByGradeGreaterThanEqual(Integer grade)
+
+List<Student> findByFirstNameStartingWith(String prefix)
+
+List<Student> findByActiveAndGradeBetween(Boolean active, Integer min, Integer max)
+
+Insert sample students via CommandLineRunner.
+
+Execute each finder and print nicely grouped results.
+
+Test examples: students in "Delhi", grade >= 9, names starting with "Sa", active students with grade between 7 and 10.
+
+
+Task 2 — Order Lookup (console-based)
+
+Goal: Implement finder methods to look up Order objects by status, date range, and customer.
+
+Entity fields: id, orderNumber, customerName, amount (Double), status (String e.g., NEW, SHIPPED), orderDate (LocalDate)
+
+Stepwise
+
+Create project OrderFinderApp with JPA and H2/MySQL.
+
+Create Order entity with listed fields.
+
+Create OrderRepository.
+
+Add finder methods:
+
+List<Order> findByCustomerName(String customerName)
+
+List<Order> findByStatus(String status)
+
+List<Order> findByAmountBetween(Double min, Double max)
+
+List<Order> findByOrderDateBetween(LocalDate start, LocalDate end)
+
+Add sample orders (mix statuses and dates) in CommandLineRunner.
+
+Call each finder and output summary lines (orderNumber, customer, status, amount).
+
+Test cases: all "SHIPPED" orders, orders for customer "Amit", orders between ₹1000–₹5000, orders placed last month (use concrete dates).

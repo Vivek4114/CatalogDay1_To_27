@@ -1,0 +1,3 @@
+Coding – 01:
+Develop a Spring Boot layered application using JdbcTemplate to perform CRUD operations on Employee data (id, name, department, salary) with Controller,
+ Service, and DAO layers.

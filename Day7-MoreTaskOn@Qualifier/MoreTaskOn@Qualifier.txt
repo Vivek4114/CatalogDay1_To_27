@@ -1,0 +1,246 @@
+Spring Core Task01: Notification Delivery System
+=================================================
+Objective
+
+Design a system that sends notifications using different channels (Email / SMS). Use constructor injection with @Qualifier to decide which notification type is used.
+
+Suggested Packages
+
+com.nit.service
+
+com.nit.processor
+
+com.nit.config
+
+com.nit.client
+
+Task Steps
+
+1️. Create NotificationService Interface
+Method: sendNotification(String message)
+
+2️. Create Two Implementations
+
+EmailNotificationService
+
+SMSNotificationService
+
+Annotate using
+@Component("emailService")
+@Component("smsService")
+
+3️. Create NotificationManager Class
+
+Depends on NotificationService
+
+Inject using constructor + @Autowired + @Qualifier
+
+Method: notifyUser()
+
+4️. Java AppConfig
+
+Use @Configuration
+
+Enable @ComponentScan
+
+5️. Main Class
+
+Load Spring context
+
+Get NotificationManager
+
+Call notify method
+
+6️. Test
+
+Change qualifier to switch Email ↔ SMS
+
+Concepts Learned
+
+Constructor Injection priority
+
+Runtime bean selection using @Qualifier
+
+Spring Core Task02: Report Generation System
+
+Objective
+Generate reports in different formats (PDF / Excel) using constructor injection and @Qualifier.
+
+Suggested Packages
+
+com.nit.service
+
+com.nit.generator
+
+com.nit.config
+
+Task Steps
+
+1️. Create ReportService Interface
+Method: generateReport()
+
+2️.Implementations
+
+PDFReportService (@Component("pdfReport"))
+
+ExcelReportService (@Component("excelReport"))
+
+3️. Create ReportManager
+
+Inject ReportService via constructor + @Qualifier
+
+4️. Java Config with ComponentScan
+
+5️. Main Class to execute report generation
+
+6️. Test by switching qualifier
+
+Setter Injection + @Qualifier
+==============================
+Spring Core Task03: Order Delivery System
+=========================================
+Objective
+Deliver orders using different delivery partners (BlueDart / Delhivery). Use setter injection with @Qualifier.
+
+Suggested Packages
+
+com.nit.service
+
+com.nit.delivery
+
+com.nit.config
+
+Task Steps
+
+1️. Create DeliveryService Interface
+Method: deliverOrder()
+
+2. Implementations
+
+BlueDartDeliveryService (@Component("blueDart"))
+
+DelhiveryService (@Component("delhivery"))
+
+3️.Create OrderManager
+
+Setter method annotated with @Autowired
+
+Use @Qualifier on setter
+
+4️. Java-based configuration
+
+5️. Main class to test delivery
+
+6️. Change qualifier to switch delivery partner
+
+Concepts Learned
+
+Setter injection flexibility
+
+Runtime dependency switching
+
+Spring Core Task04: Authentication System
+==========================================
+Objective
+Authenticate users using different login mechanisms (OTP / Password).
+
+Suggested Packages
+
+com.nit.service
+
+com.nit.auth
+
+com.nit.config
+
+Task Steps
+
+1️. Create AuthService Interface
+Method: authenticate()
+
+2️.Implementations
+
+OTPAuthService (@Component("otpAuth"))
+
+PasswordAuthService (@Component("pwdAuth"))
+
+3️.Create LoginManager
+
+Use setter injection with @Qualifier
+
+4️.AppConfig with ComponentScan
+
+5️. Main class to simulate login
+
+6️. Test by switching qualifier
+
+Field Injection + @Qualifier
+
+Spring Core Task05: Customer Support Ticket System
+
+Objective
+Handle support tickets via different support levels (L1 / L2) using field injection + @Qualifier.
+
+Suggested Packages
+
+com.nit.service
+
+com.nit.support
+
+com.nit.config
+
+Task Steps
+
+1️.Create SupportService Interface
+Method: handleTicket()
+
+2️. Implementations
+
+LevelOneSupportService (@Component("level1"))
+
+LevelTwoSupportService (@Component("level2"))
+
+3️. Create TicketProcessor
+
+Inject service directly on field
+
+Use @Autowired + @Qualifier
+
+4️. Java AppConfig
+
+5️. Main class to test ticket handling
+
+6️. Switch qualifier to change support level
+
+Spring Core Task06: Discount Calculation System
+=================================================
+Objective
+Apply discounts using different strategies (Festival / Membership) via field injection.
+
+Suggested Packages
+
+com.nit.service
+
+com.nit.discount
+
+com.nit.config
+
+Task Steps
+
+1️. Create DiscountService Interface
+Method: applyDiscount(double amount)
+
+2️. Implementations
+
+FestivalDiscountService (@Component("festival"))
+
+MembershipDiscountService (@Component("member"))
+
+3️. Create BillingProcessor
+
+Field injection using @Qualifier
+
+4️. Java-based configuration
+
+5️. Main class to calculate final bill
+
+6️. Test by switching discount type

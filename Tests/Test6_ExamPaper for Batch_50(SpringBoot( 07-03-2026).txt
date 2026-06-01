@@ -1,0 +1,14 @@
+Coding Questions: 01
+CRUD Operation using Spring Data JPA (Include All CrudRepository Methods)
+Develop a Spring Boot REST API application to perform CRUD operations using Spring Data JPA.
+Requirements:
+Create an Entity class Employee
+Create a Repository interface extending CrudRepository
+Implement the following operations:
+save()
+findById()
+findAll()
+existsById()
+count()
+deleteById()
+Create REST endpoints for all operations

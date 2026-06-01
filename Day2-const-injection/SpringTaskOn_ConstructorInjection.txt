@@ -1,0 +1,236 @@
+
+
+Note:Use xml file to complete these programs.
+
+Q1) ParkingFeeCalculator
+
+Scenario
+--------
+A parking management system calculates parking fees based on hours parked and rate per hour.
+
+Class
+------
+ParkingFeeCalculator
+
+Fields
+
+int hoursParked
+
+double ratePerHour
+
+Constructor
+
+Accept hoursParked, ratePerHour
+
+Method
+
+double calculateFee()
+
+Input
+------
+hoursParked = 6
+
+ratePerHour = 40
+
+Output
+------
+Parking Fee: ₹240.0
+
+Q2) ExamResultProcessor
+
+Scenario
+---------
+An examination system processes results using subject marks stored in a separate object.
+
+Classes
+-------
+SubjectMarks
+
+Fields
+
+int subjectA
+
+int subjectB
+
+int subjectC
+
+ExamResultProcessor
+
+Fields
+
+SubjectMarks subjectMarks
+
+Constructor
+
+Accept SubjectMarks object
+
+Methods
+
+int calculateTotal()
+
+double calculateAverage()
+
+Input
+------
+subjectA = 78
+
+subjectB = 82
+
+subjectC = 90
+
+Output
+------
+Total Marks: 250
+Average Marks: 83.33
+
+Q3) InternetUsageBillCalculator
+
+Scenario
+---------
+An internet service provider calculates the bill based on data usage details and fixed monthly charge.
+
+Classes
+--------
+DataUsageDetails
+
+Fields
+
+double dataUsedInGB
+
+double costPerGB
+
+InternetUsageBillCalculator
+
+Fields
+
+DataUsageDetails usageDetails
+
+double fixedMonthlyCharge
+
+Constructor
+
+Accept DataUsageDetails object and fixedMonthlyCharge
+
+Method
+
+double generateBill()
+
+Logic
+-----
+total = (dataUsedInGB * costPerGB) + fixedMonthlyCharge
+
+Input
+-----
+dataUsedInGB = 20
+
+costPerGB = 30
+
+fixedMonthlyCharge = 199
+
+Output
+------
+Internet Bill: ₹799.0
+
+Q4) EventTicketRevenueCalculator
+
+Scenario
+--------
+An event organizer calculates total revenue from ticket sales.
+
+Class
+-----
+EventTicketRevenueCalculator
+
+Fields
+
+int vipTickets
+
+int regularTickets
+
+double vipTicketPrice
+
+double regularTicketPrice
+
+Constructor
+
+Accept all four values
+
+Method
+
+double calculateTotalRevenue()
+
+Input
+-----
+vipTickets = 50
+
+regularTickets = 150
+
+vipTicketPrice = 1200
+
+regularTicketPrice = 500
+
+Output
+------
+Total Revenue: ₹135000.0
+
+Q5) HospitalBillingSystem
+
+Scenario
+--------
+A hospital generates a patient bill using treatment charges, room charges, and a service tax.
+
+Classes
+TreatmentDetails
+
+Fields
+
+double consultationFee
+
+double medicineCharges
+
+RoomDetails
+
+Fields
+
+double roomChargePerDay
+
+int numberOfDays
+
+HospitalBillingSystem
+
+Fields
+
+TreatmentDetails treatmentDetails
+
+RoomDetails roomDetails
+
+double serviceTaxPercentage
+
+Constructor
+
+Accept both objects and service tax percentage
+
+Method
+
+double generateFinalBill()
+
+Logic
+base = consultationFee + medicineCharges
+roomCost = roomChargePerDay * numberOfDays
+total = base + roomCost
+total += (total * serviceTaxPercentage / 100)
+
+Input
+------
+consultationFee = 800
+
+medicineCharges = 2200
+
+roomChargePerDay = 1500
+
+numberOfDays = 3
+
+serviceTaxPercentage = 10
+
+Output
+Final Hospital Bill: ₹7700.0

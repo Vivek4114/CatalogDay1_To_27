@@ -1,0 +1,92 @@
+Scenario-Based Task
+Hospital Patient Management System (Console-Based Application)
+ Objective
+
+Develop a Spring Boot Console Application to manage hospital patient records using JpaRepository.
+
+
+📌 Scenario
+
+A hospital wants to maintain patient records digitally. The system should allow administrators to:
+
+Add new patients
+
+View all patients
+
+View patient by ID
+
+Update patient details
+
+Delete patient
+
+Check if patient exists
+
+Count total patients
+
+Delete all patients
+
+Add multiple patients at once
+
+All operations must use JpaRepository built-in methods only.
+
+🗂 Requirements
+1️. Entity Class: Patient
+
+Fields:
+
+patientId (Long) – Primary Key
+
+patientName (String)
+
+age (Integer)
+
+disease (String)
+
+admissionDate (LocalDate)
+
+billAmount (Double)
+
+Include:
+
+Default constructor
+
+Parameterized constructor
+
+Getters & Setters
+
+toString() method
+
+2️. Repository Layer
+
+Create:
+
+public interface PatientRepository extends JpaRepository<Patient, Long>
+
+
+3️. Service Layer
+
+Create PatientService that uses the following JpaRepository methods:
+
+Operation	JpaRepository Method
+Add single patient	save()
+Add multiple patients	saveAll()
+View all patients	findAll()
+View patient by ID	findById()
+Check if patient exists	existsById()
+Count total patients	count()
+Update patient	save()
+Delete by ID	deleteById()
+Delete patient object	delete()
+Delete multiple patients	deleteAll(Iterable)
+Delete all patients	deleteAll()
+Get reference by ID	getReferenceById()
+Flush changes	flush()
+Save and flush	saveAndFlush()
+
+
+4️. Runner Class
+
+Create a CommandLineRunner class to demonstrate:
+
+
+

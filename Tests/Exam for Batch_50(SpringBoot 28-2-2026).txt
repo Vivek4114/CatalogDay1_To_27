@@ -1,0 +1,10 @@
+Batch: JAVA 50
+Topic: @ConfigurationProperties (2), @Profile (2)
+Use CommandLineRunner in all programs
+Q1.Create a Spring Boot application that binds properties from application.yml using @ConfigurationProperties with prefix student and prints the values at startup using CommandLineRunner.
+
+Q2.Create a Spring Boot application that binds nested configuration properties (for example, a company and its CEO details) using @ConfigurationProperties. The application should print all the configured values at startup by implementing CommandLineRunner.
+
+Q3.Create a Spring Boot application with two profiles (dev and prod) where a DatabaseService implementation is selected based on the active profile and printed at startup using CommandLineRunner.
+
+Q4.Create a Spring Boot application where different PaymentService implementations are activated using @Profile (upi and card) and the active payment mode is printed using CommandLineRunner.

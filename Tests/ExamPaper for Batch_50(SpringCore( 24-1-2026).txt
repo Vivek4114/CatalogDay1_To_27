@@ -1,0 +1,80 @@
+Module: Spring Core (Batch: JAVA 50)
+
+Question-1
+
+Requirements:
+
+Create an Engine class with suitable variables and setter methods.
+
+Create a Car class that contains an Engine reference and uses setter injection.
+
+Configure the dependency injection using Spring XML configuration.
+
+Write a main class to load the Spring container and display the car details.
+--------------------------------------------------------------------
+Question-2
+
+Write a Spring Core application where an Address object is injected into an Employee object using Setter Injection with XML configuration.
+
+Clarification / Requirements:
+
+Create an Address class with variables such as street, city, and pincode along with setter methods.
+
+Create an Employee class with variables like employeeId, employeeName, and an Address reference.
+
+Use setter methods in the Employee class to inject the Address object.
+
+Configure both Employee and Address beans using Spring XML configuration file.
+
+Write a main class to load the Spring container and display the employee details along with address details.
+
+--------------------------------------------------------------------------------------------------
+Question-3
+
+Develop a Spring Core application using Constructor Injection to inject a Laptop object into a Student class.
+
+Clarification / Requirements:
+
+Create a Laptop class with appropriate variables (such as brand, model, and price).
+
+Create a Student class with variables like studentId, studentName, and a Laptop reference.
+
+Use constructor injection in the Student class to inject the Laptop dependency.
+
+Configure the Student and Laptop beans using Spring XML configuration.
+
+Write a main class to load the Spring container and display the student and laptop details.
+--------------------------------------------------------------------------------------------------------------
+Question-4
+
+Create a Spring Core application where Account details are injected into a Customer object using Constructor-Based Dependency Injection.
+
+Clarification / Requirements:
+
+Create an Account class with appropriate variables such as accountNumber, accountType, and balance.
+
+Create a Customer class with variables like customerId, customerName, and an Account reference.
+
+Use constructor-based dependency injection in the Customer class to inject the Account object.
+
+Configure both Customer and Account beans using Spring XML configuration.
+
+Write a main class to load the Spring container and display the customer and account details.
+------------------------------------------------------------------------------------------------------------------
+Question-5
+
+Create a Spring Core application using @Autowired field injection to inject a Service object into a Controller class using annotations.
+
+Clarification / Requirements:
+
+Create a Service class with suitable variables and business methods.
+
+Create a Controller class that contains a Service reference.
+
+Use @Autowired annotation on the field in the Controller class to inject the Service dependency.
+
+Use appropriate Spring stereotype annotations such as @Component, @Service, or @Controller.
+
+Configure Spring using annotation-based configuration (XML with component scanning or Java config).
+
+Write a main class to load the Spring container and invoke the controller method to display output.

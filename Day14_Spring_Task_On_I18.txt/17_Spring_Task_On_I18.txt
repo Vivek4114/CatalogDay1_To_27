@@ -1,0 +1,108 @@
+Task 1: Multi-Language Greeting Console App
+
+Objective:
+Display a greeting message in multiple languages based on user input.
+
+Steps:
+
+Create property files for each language:
+
+messages_en.properties → English messages
+
+messages_hi.properties → Hindi messages
+
+messages_te.properties → Telugu messages
+
+Configure Spring i18n support using ResourceBundleMessageSource in a Spring configuration class.
+
+Create a Service class that:
+
+Accepts a language code (en/hi/te)
+
+Reads messages from the appropriate property file
+
+Displays the greeting message to the user
+
+Create a main application class to:
+
+Take user input for language code
+
+Call the service class to display the message
+
+Test for all language codes to verify messages are displayed correctly.
+
+Task 2: Multi-Language Login Messages
+
+Objective:
+Simulate login messages (success/failure) in different languages.
+
+Steps:
+
+Create property files:
+
+login_en.properties → Login messages in English
+
+login_hi.properties → Login messages in Hindi
+
+login_te.properties → Login messages in Telugu
+
+Configure Spring i18n with ResourceBundleMessageSource.
+
+Create a LoginService class that:
+
+Accepts username and password
+
+Checks credentials (hard-coded or mock data)
+
+Uses i18n to display login success/failure message in selected language
+
+Main application:
+
+Ask the user to choose language
+
+Take username/password input
+
+Display localized login message
+
+Test:
+
+Correct credentials → success message in selected language
+
+Wrong credentials → failure message in selected language
+
+Task 3: Multi-Language E-Commerce Checkout Messages
+
+Objective:
+Display checkout messages like “Order Confirmed” or “Payment Failed” in multiple languages.
+
+Steps:
+
+Create property files:
+
+checkout_en.properties → English messages
+
+checkout_hi.properties → Hindi messages
+
+checkout_te.properties → Telugu messages
+
+Configure Spring i18n using ResourceBundleMessageSource.
+
+Create a CheckoutService class that:
+
+Processes an order (mock)
+
+Displays checkout messages like “Order Confirmed”, “Payment Failed” using i18n
+
+Main application:
+
+Ask the user to select a language
+
+Simulate checkout process
+
+Show messages in the selected language
+
+Test for:
+
+Different languages
+
+Different order statuses

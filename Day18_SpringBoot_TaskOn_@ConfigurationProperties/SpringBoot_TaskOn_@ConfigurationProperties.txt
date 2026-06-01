@@ -1,0 +1,87 @@
+Task 1: Employee Payroll Configuration System
+
+Prefix: payroll
+
+Steps
+Create the configuration keys under payroll.
+
+Define simple values:
+
+companyName (String), currency (String), taxRate (double), overtimeEnabled (boolean)
+
+Define collections:
+
+departments (List of strings)
+
+salaryBands (Map: band → amount)
+
+Define a nested object:
+
+holidayPolicy with maxLeaves (int), carryForward (boolean), paidLeaves (int)
+
+Define a list of objects:
+
+benefits with each object having name (String), description (String), amount (double)
+
+
+Bind all the above in a payroll properties holder class.
+
+Inject the holder into a PayrollService.
+
+Implement service behaviors:
+
+Print company payroll policy snapshot (currency, tax, overtime flag)
+
+List all benefits (name + amount)
+
+Show salary bands and departments
+
+Run via main class to verify values appear as configured.
+
+
+
+
+Task 2: Online Course Platform Configuration
+
+Prefix: courseplatform
+
+Steps
+
+Create the configuration keys under courseplatform.
+
+Define simple values:
+
+platformName (String), defaultLanguage (String), subscriptionFee (double), active (boolean)
+
+Define collections:
+
+supportedLanguages (List of strings)
+
+storageLimits (Map: plan → DataSize)
+
+Define a nested object:
+
+defaultCourse with title (String), duration (Duration), instructor (String), price (double)
+
+Define a list of objects:
+
+courses with each object having title (String), duration (Duration), instructor (String), price (double), tags (List of strings)
+
+Define a map of objects:
+
+instructorDirectory where each key maps to an object with name (String), expertise (String), rating (double), bio (String)
+
+Bind all the above in a courseplatform properties holder class.
+
+Inject the holder into a CoursePlatformService.
+
+Implement service behaviors:
+
+Print default course details
+
+List all supported languages
+
+List all courses with prices and durations
+
+Run via main class to verify values.
+
